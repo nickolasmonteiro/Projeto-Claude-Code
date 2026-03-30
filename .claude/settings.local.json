@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Canva__search-designs",
+      "Bash(python -c \"from PIL import Image; print\\(''Pillow OK''\\)\")",
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(python -m pip install pillow)",
+      "Bash(python:*)",
+      "Bash(npx surge:*)",
+      "Bash(npm list:*)",
+      "Bash(npx netlify-cli:*)",
+      "Bash(gh auth:*)",
+      "Bash(\"/c/Users/nickolasmonteiro1020/AppData/Local/Programs/Python/Python314/Scripts/pip.exe\" install:*)",
+      "Bash(\"/c/Users/nickolasmonteiro1020/AppData/Local/Programs/Python/Python314/python.exe\" -m pip install python-pptx PyPDF2)",
+      "WebSearch",
+      "mcp__claude_ai_Canva__request-outline-review",
+      "Bash(pip:*)",
+      "Bash(pip3 --version)",
+      "Bash(winget install:*)",
+      "Read(//c/tools/ffmpeg/bin/**)",
+      "Read(//c/Users/nickolasmonteiro1020/AppData/Local/**)",
+      "Bash(where ffmpeg.exe)",
+      "Bash(cmd.exe /c \"where ffmpeg\")",
+      "Read(//c//**)",
+      "Read(//c/ProgramData/chocolatey/bin/**)",
+      "Bash(winget list:*)",
+      "Bash(git config:*)"
+    ]
+  }
+}
